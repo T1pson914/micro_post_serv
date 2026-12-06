@@ -9,6 +9,11 @@ class CategorySchema(BaseModel):
 
 
 
+class CategoryCreateSchema(BaseModel):
+    title: str
+
+
+
 class PostSchema(BaseModel):
     post_id: int
     title: str

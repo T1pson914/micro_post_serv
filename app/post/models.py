@@ -39,3 +39,10 @@ class Post(Base):
     category_id: Mapped[int] = mapped_column(ForeignKey('categories.category_id',ondelete='CASCADE'),nullable=False)
 
     category: Mapped['Category'] = relationship('Category',back_populates='posts')
+
+    user_id: Mapped[int] = mapped_column(Integer,nullable=False)
+
+    __table_args__ = (
+        PrimaryKeyConstraint('post_id',name='pk_posts'),
+        UniqueConstraint('title',name='uq_posts_title'),
+    )
