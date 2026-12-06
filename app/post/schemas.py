@@ -1,4 +1,5 @@
 from pydantic import BaseModel
+from datetime import datetime
 
 
 
@@ -13,7 +14,7 @@ class PostSchema(BaseModel):
     title: str
     content: str
     category: str
-
+    created_at: datetime
 
 
 class PostCreateShema(BaseModel):
