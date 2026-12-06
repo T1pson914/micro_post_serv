@@ -12,7 +12,7 @@ class PostSchema(BaseModel):
     post_id: int
     title: str
     content: str
-    category: CategorySchema
+    category: str
 
 
 
